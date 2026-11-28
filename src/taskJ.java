@@ -1,0 +1,15 @@
+import java.util.Scanner;
+public class taskJ {
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String a = sc.nextLine();
+        String[] b = a.split(" ");
+        String c = b[0];
+        for(int i=0; i<b.length; i++){
+            if(b[i].length()>c.length()){
+                c = b[i];
+            }
+        }
+        System.out.println(c);
+    }
+}
